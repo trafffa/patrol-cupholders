@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffa Customs | GU Patrol Cupholders</title>
+    <style>
+        :root {
+            --primary: #d32f2f;
+            --dark: #1a1a1a;
+            --light: #f4f4f4;
+            --white: #ffffff;
+        }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; background: var(--light); color: var(--dark); line-height: 1.6; }
+        
+        header { 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://via.placeholder.com/1200x400?text=Nissan+Patrol+Interior');
+            background-size: cover;
+            background-position: center;
+            color: white; 
+            padding: 5rem 1rem; 
+            text-align: center; 
+        }
+        header h1 { font-size: 3rem; letter-spacing: 4px; margin: 0; text-transform: uppercase; }
+        header p { font-size: 1.2rem; opacity: 0.8; margin-top: 10px; }
+
+        .container { max-width: 1100px; margin: auto; padding: 2rem; }
+        
+        .product-section { 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 3rem; 
+            background: var(--white); 
+            padding: 2rem; 
+            border-radius: 12px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            margin-top: -4rem;
+        }
+        
+        .product-image img { width: 100%; border-radius: 8px; }
+        
+        .product-info h2 { font-size: 2rem; margin-top: 0; color: var(--dark); }
+        .price { font-size: 1.8rem; color: var(--primary); font-weight: bold; margin: 1rem 0; }
+        
+        .features { list-style: none; padding: 0; margin: 1.5rem 0; }
+        .features li { margin-bottom: 12px; padding-left: 30px; position: relative; font-weight: 500; }
+        .features li::before { content: '✓'; position: absolute; left: 0; color: var(--primary); font-weight: bold; }
+        
+        .buy-btn { 
+            display: block; background: var(--primary); color: white; padding: 1.2rem; 
+            text-decoration: none; border-radius: 6px; font-weight: bold; text-align: center;
+            font-size: 1.1rem; transition: 0.3s;
+        }
+        .buy-btn:hover { background: #b71c1c; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(211, 47, 47, 0.3); }
+
+        footer { background: var(--white); padding: 4rem 1rem; margin-top: 4rem; text-align: center; border-top: 1px solid #ddd; }
+        .credit-box { max-width: 600px; margin: auto; color: #666; font-size: 0.9rem; }
+        .credit-link { color: var(--primary); text-decoration: none; font-weight: bold; }
+
+        @media (max-width: 768px) { 
+            .product-section { grid-template-columns: 1fr; margin-top: 0; }
+            header h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TRAFFA CUSTOMS</h1>
+    <p>Premium 3D Printed Accessories for the GU Patrol</p>
+</header>
+
+<div class="container">
+    <div class="product-section">
+        <div class="product-image">
+            <img src="https://via.placeholder.com/600x600?text=GU+Patrol+Cupholder" alt="GU Patrol Cupholder">
+        </div>
+        <div class="product-info">
+            <h2>GU Series Drop-In Cupholder</h2>
+            <p class="price">$XX.XX AUD</p>
+            <p>Upgrade your Patrol interior with this custom-fit cupholder. Designed to fit perfectly into the factory console, providing a secure spot for large bottles and accessories.</p>
+            
+            <ul class="features">
+                <li>Heat-Resistant Material (Won't warp)</li>
+                <li>Fits Australian GU Series 1, 2, 3, & 4</li>
+                <li>Secure fit - no drilling required</li>
+                <li>Designed & Printed in Australia</li>
+            </ul>
+
+            <a href="mailto:your-email@example.com?subject=Order Inquiry" class="buy-btn">SEND ORDER INQUIRY</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="credit-box">
+        <h3>Design Heritage</h3>
+        <p>This product is produced by <strong>Traffa Customs</strong>.</p>
+        <p>Original 3D Design credit goes to 
+            <a class="credit-link" href="https://www.crealitycloud.com/model-detail/nissan-patrol-cup-holder?source=61" target="_blank">
+                Rabee on Creality Cloud
+            </a>.
+        </p>
+        <p style="margin-top: 2rem; opacity: 0.5;">&copy; 2026 Traffa Customs</p>
+    </div>
+</footer>
+
+</body>
+</html>
